@@ -26,7 +26,8 @@ Windows 10 or 11 (64-bit). No ads, no tracking, nothing extra.
 - **Recent files:** your last 12 creations are kept between sessions
 - Undo and redo for every change, keyboard shortcuts (press **?**), and light and dark themes
 
-![Result](https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/banner-2.png)
+<img width="1320" height="860" alt="banner-1" src="https://github.com/user-attachments/assets/e4354ff8-b80b-4eb4-afdb-e1838d451825" />
+
 
 ## How to use
 
