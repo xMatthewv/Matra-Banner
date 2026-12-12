@@ -2,7 +2,7 @@
 
 Turn any video, or a link to one, into an animated profile banner, server banner or avatar that's ready to upload to Discord. Pick the area, pick the moment, add text or a tint, and Matra Banner makes a looping GIF that fits Discord's 10 MB limit.
 
-![Matra Banner](https://raw.githubusercontent.com/xMatthewv/Matra-Hub/main/shots/banner-1.png)
+<img width="1320" height="860" alt="banner-1" src="https://github.com/user-attachments/assets/c26b941a-fa3b-474e-bc47-5b3f4917cee8" />
 
 ## Download
 
